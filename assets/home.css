@@ -32,7 +32,7 @@ a { color: var(--head); text-decoration: none; }
 
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 @media (min-width: 1024px) {
-  .wrap { display: flex; gap: 60px; }
+  .wrap { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 60px; }
 }
 
 /* left rail */
@@ -40,7 +40,6 @@ a { color: var(--head); text-decoration: none; }
 @media (min-width: 1024px) {
   .rail {
     position: sticky; top: 0; height: 100vh;
-    width: 44%; flex-shrink: 0;
     display: flex; flex-direction: column; justify-content: space-between;
     padding: 96px 0;
   }
@@ -61,8 +60,8 @@ a { color: var(--head); text-decoration: none; }
 .nav a:focus-visible .ind { width: 64px; background: var(--head); }
 
 .rail-foot { margin-top: 48px; }
-.public-resume { display: inline-block; margin-top: 5px; padding: 3px 0; color: var(--accent); font-size: .95rem; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
-.public-resume:hover { color: var(--head); }
+.resume-note { margin: 16px 0 0; font-size: .95rem; }
+.resume-note a:hover { color: var(--head); }
 .socials { display: flex; gap: 18px; }
 .socials a { color: var(--text-dim); display: inline-flex; }
 .socials a:hover { color: var(--head); transform: translateY(-2px); transition: 0.15s; }
@@ -70,7 +69,7 @@ a { color: var(--head); text-decoration: none; }
 
 /* right column */
 .content { padding-top: 64px; padding-bottom: 80px; }
-@media (min-width: 1024px) { .content { width: 56%; padding-top: 96px; } }
+@media (min-width: 1024px) { .content { padding-top: 96px; } }
 .sec { margin-bottom: 96px; scroll-margin-top: 24px; }
 .sec-h { font-size: 0.72rem; font-family: var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--head); font-weight: 700; margin: 0 0 24px; }
 @media (min-width: 1024px) { .sec-h { display: none; } }
