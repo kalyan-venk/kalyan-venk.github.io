@@ -44,8 +44,8 @@
   <header class="rail">
     <div>
       <h1><a href="/">Kalyan Venkatesh</a></h1>
-      <h2>Data &middot; Operations</h2>
-      <a class="public-resume" href="/Kalyan_Venkatesh_Resume.pdf?v=560dc5be0436">Resume</a>
+      <h2>Data &middot; Analysis</h2>
+      <a class="public-resume" href="/Kalyan_Venkatesh_Resume.pdf?v=c9a850403255">Resume</a>
       <nav class="nav">
         <a href="#about" data-sec="about"><span class="ind"></span>About</a>
         <a href="#experience" data-sec="experience"><span class="ind"></span>Experience</a>
@@ -66,13 +66,14 @@
     <section class="sec" id="about">
       <h2 class="sec-h">About</h2>
       <div class="prose">
-        <p>Hey! I'm Kalyan.</p>
-        <p>As a Software Engineer with 2 years of work experience at <a href="https://sensen.ai/">sensen.ai</a>, I bring immense depth in SQL &amp; Python, to be brief.</p>
-        <p>Being the only Data Scientist at sensen.ai, I had an immense pleasure of interacting with on-site stakeholders and clients, every other day. We had about 80+ clients and I loved handling every one of their Data Science requirements by myself. That lasted an impact on me and I started loving roles that actively tackle client's problems, interact with them and provide solutions based on statistical grounding. This made me grow into a beast in SQL, thanks to sensen.</p>
-        <p>One of the most significant achievements of mine was the model evaluation framework, which keeps the clients posted on their model performance. I designed this specially for parking sites and it went on to become a standard across sensen. We had about 26 clients who had parking deployments by the time I left sensen in August 2024 and every one of them had this eval framework.</p>
-        <p>Then I delved deep into Computer Science, pursuing my Master of Science at <a href="https://www.depaul.edu/">DePaul University, Chicago</a>. Over 2 years, I had a great pleasure to study depths of Data and its role in shaping the AI systems. My graduate research studied the statistics of LLM performance in monitoring conditions and tried to indirectly quantify hallucination.</p>
-        <p>Having finished my graduation, I'm going to take on more clients and try to solve their problems based on true data.</p>
-        <p>This is my story and thanks for reading it till the end. I'd love to have a chat with you. My contact details are in the bottom left part of the website. See you!</p>
+        <p>Hi! Welcome to my website! I'm happy to walk you through my story. Get some coffee, and happy reading!</p>
+        <p>Ever since I was a kid, I've always been curious about things. Somehow, I could see patterns. At first, I thought it was just a gut feeling. Maybe I developed it as a survival mechanism. As I grew older, I saw that every such pattern could be seen through data, which is just what we observe about the different things we measure.</p>
+        <p>I got to explore the very science of data at <a href="https://sensen.ai/">sensen.ai</a>. As it was a scale-up, I got a golden opportunity to handle the whole domain of data science within 3 months. I remember my director told me, “It's great you're starting your career here. You get to know the whole working of a company. You get to see the live impact of your work.” Every other day, I used to speak to on-site stakeholders and clients about the exact requirements. SQL has been a significant addition to my arsenal since then.</p>
+        <p>If I had to point out one thing that I enjoyed the most, it would be the model evaluation framework. When Sensen started delivering parking solutions, it had to fine-tune its tech slightly because a model that is trained to read a vehicle's number plate might not reliably tell you whether the vehicle is entering the parking lot or leaving it. It was chaotic at the start. There were a plethora of instances where we would have an entry event but couldn't find the exit event, or vice versa. So the whole session couldn't be billed. Money lost. It was estimated that we were losing $6K a month on average at each site. It was code red. I remember staying up late and making this solution in PostgreSQL. At its core, it tries to find a pragmatic pair of entry and exit events. So simple, right? No. I got my first real taste of messy production data here. We couldn't find pairs for many events. For a moment, I wondered, “Is my code wrong, or are they genuinely missing?” All those unpaired events gave us a chance to narrow down our search of the video footage to possible time ranges, and we improved our models significantly. Something I developed in such a hurry to pinpoint and possibly counter the failures later went on to become the company standard. For every parking solution Sensen had, this solution was the default check that ran 24/7 on its production servers. This makes me wonder if the best things are often unplanned. Most of our end users were nontechnical. They don't need to know anything about relational databases. They can simply generate a report by selecting their desired time ranges and sites and see how their models are doing.</p>
+        <p>There's a saying that you can't improve something you don't track. Each event has different stages, and when we handle millions of them, it's easy to lose track of things. By the time you realize it, things might have gotten messy. My event tracking system tracks the time each event spends in different stages, so you get an idea of where it's taking time. As a side benefit, you can even get to improve the existing system.</p>
+        <p>The pleasure was all mine in handling the data science domain for almost 2 years before I went on to pursue my master's in computer science. I got a lovely chance to deliver 300+ such solutions to all of Sensen's 80+ clients. To be honest, I don't even remember what all those solutions were.</p>
+        <p>Oh yeah, there was one instance when we received a complaint that when police officers pulled over vehicles and decided to issue an on-the-spot ticket, they had to wait too long for the ticket to be generated. Imagine hitting Issue and waiting for a minute or so while the driver in the vehicle is probably mad at you for pulling them over XD! So we had a goal to make this process quicker. My part of the workflow was all in the database. I got to study and implement PL/SQL functions, which were an excellent fit for speeding this up. I also got to see that the existing joins and filters were so bad. Imagine someone asking you to cook for 20 people and discard 18 portions when you could just cook for 2. With the functions and optimal joins and filters, the time was reduced by almost half.</p>
+        <p>Now, having finished my grad studies, I am looking forward to tackling more such issues on a different playground, with a different audience and different conditions. As they say, focus on the basics, and our game will be great!</p>
       </div>
     </section>
 
@@ -93,9 +94,6 @@
             <h4>Software Engineer</h4>
             <p>Jan 2023 to Aug 2024</p>
           </div>
-          <p>On-site teams across 4 countries brought me the problems they were seeing. I wrote the SQL, deployed the changes and checked the results with them. Over 2 years at sensen.ai I delivered 300+ reports that clients could run themselves by choosing the dates, sites or cameras they wanted to see.</p>
-          <p>Billing was a good example. Every 2 weeks, staff counted tickets by type, looked up the charges and worked out how much to invoice. I put those calculations into the product. Nearly every client used the new report and preparing a billing cycle went from about 10 hours to 2 per client.</p>
-          <p>At parking sites, a missed entry or exit could leave a stay unbilled. I built a way for clients to see which records paired up and which ones needed investigation. Those checks became standard across 26 parking deployments and helped the team reduce unbillable events by about 5%.</p>
         </article>
 
         <article class="home-role">
@@ -103,14 +101,13 @@
             <h4>Software Engineer Intern</h4>
             <p>Aug 2022 to Jan 2023</p>
           </div>
-          <p>When an officer issued a ticket on patrol, the system had to pull the details from several tables while the officer waited. I wrote reusable SQL functions for about 15 ticket types and used them in the ticket-generation service. That cut the database lookup from roughly 800–900 milliseconds to 400–450.</p>
-          <p>I also wrote a Python job to compress older evidence images while keeping the plates readable. Its first run freed more than 400 GB and let us put off server upgrades for 4 to 5 months.</p>
         </article>
       </div>
     </section>
 
     <section class="sec" id="projects">
       <h2 class="sec-h">Projects</h2>
+      <p class="prose">Too long to read? <a href="/Kalyan_Venkatesh_Resume.pdf?v=c9a850403255">Here's my resume</a></p>
 
       <article class="home-project reveal" id="product-compass" aria-labelledby="product-compass-title">
         <div class="home-project-head">
