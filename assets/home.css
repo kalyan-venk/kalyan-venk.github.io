@@ -30,13 +30,13 @@ body {
 ::selection { background: var(--sel); }
 a { color: var(--head); text-decoration: none; }
 
-.wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
 @media (min-width: 1024px) {
   .wrap {
     display: grid;
     grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
-    gap: 60px;
-    padding-inline: 20px;
+    gap: 80px;
+    padding-inline: 16px;
   }
 }
 
@@ -78,9 +78,11 @@ a { color: var(--head); text-decoration: none; }
 .sec { margin-bottom: 96px; scroll-margin-top: 24px; }
 .sec-h { font-size: 0.72rem; font-family: var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--head); font-weight: 700; margin: 0 0 24px; }
 @media (min-width: 1024px) { #about > .sec-h { display: none; } }
+.section-label { margin: 0 0 4px; font-family: var(--mono); font-size: 0.64rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
 
 .prose p { margin: 0 0 16px; }
 .prose a { color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: 0.15em; }
+#about .prose { text-align: justify; }
 
 /* experience + projects: hover-lit rows, no cards */
 .row { display: grid; grid-template-columns: 130px 1fr; gap: 8px 24px; padding: 20px; margin: 0 -20px; border-radius: 10px; border: 1px solid transparent; transition: background 0.18s, border-color 0.18s; }
@@ -99,7 +101,6 @@ a { color: var(--head); text-decoration: none; }
 /* one company with a connected role history */
 .home-company { padding: 0; margin: 0; }
 .home-company-head { display: flex; align-items: end; justify-content: space-between; gap: 18px; padding: 12px 0 6px; }
-.home-company-label { margin: 0 0 4px; font-family: var(--mono); font-size: 0.64rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
 .home-company-head h3 { margin: 0; color: var(--head); font-size: 1.2rem; }
 .home-company-tenure { margin: 0; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.04em; color: var(--text-dim); text-align: right; }
 .home-role { position: relative; margin-left: 8px; padding: 22px 0 4px 28px; }
@@ -113,6 +114,8 @@ a { color: var(--head); text-decoration: none; }
 
 /* project entries continue the homepage timeline without becoming cards */
 .home-project { display: block; padding: 20px; margin: 0 -20px; border: 1px solid transparent; border-radius: 10px; transition: background 0.18s, border-color 0.18s, transform 0.18s; }
+@media (min-width: 1024px) { .home-project { margin-inline: -16px; padding-inline: 16px; } }
+.section-label + .home-project { margin-inline: 0; padding: 0 0 20px; border: 0; }
 .home-project + .home-project { margin-top: 8px; }
 a.home-project:hover { background: var(--bg-soft); border-color: var(--line); transform: translateY(-2px); }
 .home-project-head { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; }
